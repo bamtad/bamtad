@@ -1,0 +1,45 @@
+name: Refresh profile visuals
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Self-hosted contribution heatmap. PROFILE_TOKEN must be a classic PAT
+      # with the read:user scope — the built-in GITHUB_TOKEN cannot read
+      # private contribution counts, so without it the graph shows public only.
+      - name: Render contribution graph
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          USER_LOGIN: ${{ github.repository_owner }}
+        run: node scripts/contribution-graph.mjs
+
+      - name: Render contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#0a0a0a
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ffffff
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
