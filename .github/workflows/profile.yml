@@ -25,6 +25,7 @@ jobs:
       - name: Render contribution graph
         env:
           GH_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USER_LOGIN: ${{ github.repository_owner }}
         run: node scripts/contribution-graph.mjs
 
