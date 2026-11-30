@@ -17,6 +17,9 @@ in the code, which shapes what I build.
   <a href="https://www.linkedin.com/in/beamlak-tadesse/">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-beamlak--tadesse-ffffff?style=flat-square&labelColor=0a0a0a&color=141414&logo=linkedin&logoColor=white">
   </a>
+  <a href="mailto:beamlak117@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-beamlak117@gmail.com-ffffff?style=flat-square&labelColor=0a0a0a&color=141414&logo=gmail&logoColor=white">
+  </a>
   <a href="https://github.com/Cosyn-Tech">
     <img alt="Cosyn Tech" src="https://img.shields.io/badge/Cosyn_Tech-Organisation-ffffff?style=flat-square&labelColor=0a0a0a&color=141414&logo=github&logoColor=white">
   </a>
