@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Beamlak Tadesse">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Beamlak Tadesse - enterprise systems, product, operations">
   <defs>
     <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
       <path d="M48 0 L0 0 0 48" fill="none" stroke="#0a0a0a" stroke-opacity="0.045" stroke-width="1"/>
@@ -33,7 +33,7 @@
   </g>
 
   <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <text x="72" y="74" font-size="12" letter-spacing="4.2" fill="#8a8a8a" font-weight="500">ADDIS ABABA · ETHIOPIA</text>
+    <text x="72" y="74" font-size="12" letter-spacing="4.2" fill="#8a8a8a" font-weight="500">ENTERPRISE SYSTEMS · PRODUCT · OPERATIONS</text>
     <text x="72" y="162" font-size="66" letter-spacing="-2" fill="#0a0a0a" font-weight="700">Beamlak Tadesse</text>
     <rect x="72" y="201" width="1056" height="1" fill="#0a0a0a" fill-opacity="0.14"/>
     <g clip-path="url(#ruleClip)">
@@ -41,6 +41,6 @@
         <animate attributeName="x" from="-420" to="1200" dur="6s" repeatCount="indefinite"/>
       </rect>
     </g>
-    <text x="72" y="240" font-size="14" letter-spacing="4" fill="#555555" font-weight="500">I BUILD SOFTWARE AND THE COMPANIES AROUND IT</text>
+    <text x="72" y="240" font-size="14" letter-spacing="4" fill="#555555" font-weight="500">I BUILD THE SYSTEMS ORGANISATIONS RUN ON</text>
   </g>
 </svg>
